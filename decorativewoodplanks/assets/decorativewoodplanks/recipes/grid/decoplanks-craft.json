@@ -1,0 +1,213 @@
+[
+
+  {
+    "ingredientPattern": "H_,PP,PP",
+    
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "game:hammer-*",
+        "isTool": true
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-*",
+        "allowedVariants": [
+          "aged",
+          "birch",
+          "oak",
+          "maple",
+          "pine",
+          "acacia",
+          "kapok",
+          "redwood",
+          "larch",
+          "baldcypress",
+          "walnut",
+          "ebony",
+          "purpleheart"
+        ],
+        "name": "wood"
+      }
+    },
+    "width": 2,
+    "height": 3,
+    "recipeGroup": 3,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "decoplanks-{wood}-aligned-ud"
+    }
+  },
+  {
+    "ingredientPattern": "_S,PP,PP",
+    
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-*",
+        "allowedVariants": [
+          "aged",
+          "birch",
+          "oak",
+          "maple",
+          "pine",
+          "acacia",
+          "kapok",
+          "redwood",
+          "larch",
+          "baldcypress",
+          "walnut",
+          "ebony",
+          "purpleheart"
+        ],
+        "name": "wood"
+      }
+    },
+    "width": 2,
+    "height": 3,
+    "recipeGroup": 3,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "decoplanks-{wood}-thin-ud"
+    }
+
+  },
+  {
+    "ingredientPattern": "HS,PP,PP",
+    
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "game:hammer-*",
+        "isTool": true
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-*",
+        "allowedVariants": [
+          "aged",
+          "birch",
+          "oak",
+          "maple",
+          "pine",
+          "acacia",
+          "kapok",
+          "redwood",
+          "larch",
+          "baldcypress",
+          "walnut",
+          "ebony",
+          "purpleheart"
+        ],
+        "name": "wood"
+      }
+    },
+    "width": 2,
+    "height": 3,
+    "recipeGroup": 3,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "decoplanks-{wood}-thinaligned-ud"
+    }
+
+  },
+  {
+    "ingredientPattern": "H__,_PP,PP_",
+    
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "game:hammer-*",
+        "isTool": true
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-*",
+        "allowedVariants": [
+          "aged",
+          "birch",
+          "oak",
+          "maple",
+          "pine",
+          "acacia",
+          "kapok",
+          "redwood",
+          "larch",
+          "baldcypress",
+          "walnut",
+          "ebony",
+          "purpleheart"
+        ],
+        "name": "wood"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 3,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "decoplanks-{wood}-herringbone-ud"
+    }
+  },
+  {
+    "ingredientPattern": "HS_,_PP,PP_",
+    
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "game:hammer-*",
+        "isTool": true
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-*",
+        "allowedVariants": [
+          "aged",
+          "birch",
+          "oak",
+          "maple",
+          "pine",
+          "acacia",
+          "kapok",
+          "redwood",
+          "larch",
+          "baldcypress",
+          "walnut",
+          "ebony",
+          "purpleheart"
+        ],
+        "name": "wood"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 3,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "decoplanks-{wood}-thinherringbone-ud"
+    }
+
+  }
+
+
+]

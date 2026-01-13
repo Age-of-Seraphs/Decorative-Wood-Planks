@@ -1,0 +1,87 @@
+[
+  {
+    "enabled": false,
+    "ingredientPattern": "P",
+    "ingredients": {
+      "P": {
+        "type": "block",
+        "code": "decoplanks-*-aligned-ud",
+        "name": "wood"
+      }
+    },
+    "width": 1,
+    "height": 1,
+    "output": {
+      "type": "block",
+      "code": "decoplanks-{wood}-thinaligned-ud"
+    }
+  },
+  {
+    "enabled": false,
+    "ingredientPattern": "P",
+    "ingredients": {
+      "P": {
+        "type": "block",
+        "code": "decoplanks-*-thinaligned-ud",
+        "name": "wood"
+      }
+    },
+    "width": 1,
+    "height": 1,
+    "output": {
+      "type": "block",
+      "code": "decoplanks-{wood}-thin-ud"
+    }
+  },
+  {
+    "enabled": false,
+    "ingredientPattern": "P",
+    "ingredients": {
+      "P": {
+        "type": "block",
+        "code": "decoplanks-*-thin-ud",
+        "name": "wood"
+      }
+    },
+    "width": 1,
+    "height": 1,
+    "output": {
+      "type": "block",
+      "code": "decoplanks-{wood}-herringbone-ud"
+    }
+  },
+  {
+    "enabled": false,
+    "ingredientPattern": "P",
+    "ingredients": {
+      "P": {
+        "type": "block",
+        "code": "decoplanks-*-herringbone-ud",
+        "name": "wood"
+      }
+    },
+    "width": 1,
+    "height": 1,
+    "output": {
+      "type": "block",
+      "code": "decoplanks-{wood}-thinherringbone-ud"
+    }
+  },
+  {
+    "enabled": false,
+    "ingredientPattern": "P",
+    "ingredients": {
+      "P": {
+        "type": "block",
+        "code": "decoplanks-*-thinherringbone-ud",
+        "name": "wood"
+      }
+    },
+    "width": 1,
+    "height": 1,
+    "output": {
+      "type": "block",
+      "code": "decoplanks-{wood}-aligned-ud"
+    }
+  }
+]

@@ -1,0 +1,117 @@
+[
+  {
+    "ingredientPattern": "S,P",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true
+      },
+      "P": {
+        "type": "block",
+        "code": "decoplanks-*-aligned-ud",
+        "name": "wood"
+      }
+    },
+    "width": 1,
+    "height": 2,
+    "shapeless": true,
+    "output": {
+      "type": "item",
+      "code": "game:plank-{wood}",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "S,P",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true
+      },
+      "P": {
+        "type": "block",
+        "code": "decoplanks-*-thinaligned-ud",
+        "name": "wood"
+      }
+    },
+    "width": 1,
+    "height": 2,
+    "shapeless": true,
+    "output": {
+      "type": "item",
+      "code": "game:plank-{wood}",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "S,P",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true
+      },
+      "P": {
+        "type": "block",
+        "code": "decoplanks-*-thin-ud",
+        "name": "wood"
+      }
+    },
+    "width": 1,
+    "height": 2,
+    "shapeless": true,
+    "output": {
+      "type": "item",
+      "code": "game:plank-{wood}",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "S,P",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true
+      },
+      "P": {
+        "type": "block",
+        "code": "decoplanks-*-herringbone-ud",
+        "name": "wood"
+      }
+    },
+    "width": 1,
+    "height": 2,
+    "shapeless": true,
+    "output": {
+      "type": "item",
+      "code": "game:plank-{wood}",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "S,P",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true
+      },
+      "P": {
+        "type": "block",
+        "code": "decoplanks-*-thinherringbone-ud",
+        "name": "wood"
+      }
+    },
+    "width": 1,
+    "height": 2,
+    "shapeless": true,
+    "output": {
+      "type": "item",
+      "code": "game:plank-{wood}",
+      "quantity": 4
+    }
+  }
+]

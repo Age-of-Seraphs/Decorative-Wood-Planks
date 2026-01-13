@@ -1,0 +1,15 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "Content",
+    "modid": "decowoodplanks",
+    "name": "decoewoodplanks",
+    "authors": [
+        "Captanredbeard"
+    ],
+    "description": "Adds new wood planks block variants (some of which stolen from the working classes)",
+    "version": "1.0.0",
+  "dependencies": {
+    "game": "1.21.0",
+    "attributerenderinglibrary": "2.4.0"
+  }
+}
